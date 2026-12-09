@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.tiendagajo.controller.MainController"
+      stylesheets="@css/pantalla-principal.css"
+      spacing="14" prefWidth="980" prefHeight="540">
+    <padding>
+        <Insets top="18" right="18" bottom="18" left="18"/>
+    </padding>
+
+    <VBox spacing="3">
+        <Label text="Tienda Gajo - Inventario y Ventas" styleClass="titulo-principal"/>
+        <Label text="Guitarras registradas (estado inicial por defecto: Revisión)" styleClass="subtitulo"/>
+    </VBox>
+
+    <HBox spacing="10">
+        <Button text="Registrar" onAction="#onRegistrar" styleClass="btn-registrar"/>
+        <Button text="Modificar" onAction="#onModificar" styleClass="btn-modificar"/>
+        <Button text="Eliminar" onAction="#onEliminar" styleClass="btn-eliminar"/>
+    </HBox>
+
+    <TableView fx:id="tabla" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="60"/>
+            <TableColumn fx:id="colTipo" text="Tipo" prefWidth="150"/>
+            <TableColumn fx:id="colCodigo" text="Código" prefWidth="105"/>
+            <TableColumn fx:id="colMarca" text="Marca" prefWidth="130"/>
+            <TableColumn fx:id="colModelo" text="Modelo" prefWidth="160"/>
+            <TableColumn fx:id="colEstado" text="Estado" prefWidth="110"/>
+            <TableColumn fx:id="colProveedor" text="Proveedor" prefWidth="130"/>
+            <TableColumn fx:id="colPrecioFinal" text="Precio final" prefWidth="130"/>
+        </columns>
+    </TableView>
+
+    <Label fx:id="lblMensaje" text="Listo."/>
+</VBox>
