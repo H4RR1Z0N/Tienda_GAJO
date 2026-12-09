@@ -1,0 +1,122 @@
+
+.root {
+    -fx-background-color: #f7f4ef;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 13px;
+}
+
+.titulo-formulario {
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3b2314;
+}
+
+.seccion-formulario {
+    -fx-font-size: 13.5px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #7c4a27;
+}
+
+.label {
+    -fx-text-fill: #2d241e;
+    -fx-font-weight: 600;
+}
+
+/* --- CAMPOS DE ENTRADA --- */
+.text-field {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #1f1916;
+    -fx-prompt-text-fill: #9c8f83;
+    -fx-border-color: #d6c7b8;
+    -fx-border-width: 1.2;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 6 10 6 10;
+}
+
+.text-field:focused {
+    -fx-border-color: #8b5329;
+    -fx-background-color: #fffdfa;
+}
+
+.combo-box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #d6c7b8;
+    -fx-border-width: 1.2;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 2 6 2 6;
+}
+
+.combo-box:focused {
+    -fx-border-color: #8b5329;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: #1f1916;
+    -fx-background-color: transparent;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #d6c7b8;
+}
+
+.combo-box-popup .list-view .list-cell {
+    -fx-text-fill: #1f1916;
+    -fx-padding: 6 10 6 10;
+}
+
+.combo-box-popup .list-view .list-cell:hover,
+.combo-box-popup .list-view .list-cell:selected {
+    -fx-background-color: #efe5d8;
+    -fx-text-fill: #3b2314;
+}
+
+.check-box {
+    -fx-text-fill: #2d241e;
+    -fx-font-weight: 600;
+}
+
+.check-box .box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #c2ae9b;
+    -fx-border-radius: 4;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: #6f3f1d;
+}
+
+.separator .line {
+    -fx-border-color: #e2d6c8;
+}
+
+/* --- BOTONES --- */
+.btn-guardar {
+    -fx-background-color: #6f3f1d;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-padding: 9 20 9 20;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.btn-guardar:hover {
+    -fx-background-color: #542e14;
+}
+
+.btn-volver {
+    -fx-background-color: #e9e0d4;
+    -fx-text-fill: #3b2314;
+    -fx-font-weight: bold;
+    -fx-padding: 9 18 9 18;
+    -fx-background-radius: 6;
+    -fx-border-color: #cbbba9;
+    -fx-border-radius: 6;
+    -fx-cursor: hand;
+}
+
+.btn-volver:hover {
+    -fx-background-color: #dfd2c2;
+}
